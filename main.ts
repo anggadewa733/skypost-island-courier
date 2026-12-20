@@ -1,3 +1,4 @@
+// SKYPOST mission: fly courier routes between sky islands, threading rings and dropping cargo on target before the night landing.
 // SKYPOST Island Courier entrypoint: hands in the island-courier flight game (4 routes,
 // rings, cargo drops, night landing) with its dense altitude/speed/heading HUD.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
