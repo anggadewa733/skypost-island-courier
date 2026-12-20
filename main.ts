@@ -1,3 +1,5 @@
+// SKYPOST Island Courier entrypoint: hands in the island-courier flight game (4 routes,
+// rings, cargo drops, night landing) with its dense altitude/speed/heading HUD.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
